@@ -1,0 +1,3 @@
+human_cost_usd,threshold,notes
+0.0,0.6,90% gate selected from offline eval
+1.5,measure_again,run sweep with matching large-only baseline
